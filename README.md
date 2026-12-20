@@ -598,7 +598,12 @@ Ideas for extending the app:
 
 ## License
 
-This project is licensed under the **GPL-2.0** License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the GNU Affero General Public
+License v3.0 or later (AGPL-3.0-or-later).
+
+Copyright © 2025-2026 Markus Begerow.
+
+See the [LICENSE](LICENSE) file for details.
 
 ## Support
 
