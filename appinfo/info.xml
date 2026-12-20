@@ -45,7 +45,7 @@ A powerful Nextcloud app that integrates local Large Language Models (LLMs) dire
 - Local LLM Server (Ollama, LM Studio, vLLM, or any OpenAI-compatible endpoint)
     ]]></description>
     <version>1.0.0</version>
-    <licence>gpl</licence>
+    <licence>agpl</licence>
     <author mail="mail@markus-begerow.de">Markus Begerow</author>
     <namespace>LocalLlm</namespace>
     <category>tools</category>
